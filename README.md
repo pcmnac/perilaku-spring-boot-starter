@@ -97,4 +97,4 @@ and CI uses read-only permissions with actions pinned by SHA, CodeQL and depende
 
 ## License
 
-[Apache License 2.0](LICENSE).
+[MIT License](LICENSE). See also the [Code of Conduct](CODE_OF_CONDUCT.md).

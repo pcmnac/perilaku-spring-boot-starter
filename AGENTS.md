@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Spring Boot auto-configuration for `io.github.pcmnac:perilaku`: scans `@BehaviorOf` classes in the application packages and builds
-behaviors with Spring autowiring. Java 17+ library, Maven, Apache 2.0, Spring Boot 4.2. Not published.
+behaviors with Spring autowiring. Java 17+ library, Maven, MIT, Spring Boot 4.2. Not published.
 
 ## Layout
 - `src/main/java/.../spring/PerilakuAutoConfiguration.java` the `BehaviorRegistry` bean and the package scan.
