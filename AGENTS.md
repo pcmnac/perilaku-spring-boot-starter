@@ -21,5 +21,8 @@ behaviors with Spring autowiring. Java 17+ library, Maven, Apache 2.0, Spring Bo
 - GitHub Actions pinned by SHA with a `# vX.Y.Z` comment; Dependabot commits start with `⬆️`.
 - Behaviors are not Spring beans: do not register them in the context.
 
+## CI matrix
+- Java 17 and 21 on the Boot version in the POM, plus Boot 4.1.3 and 4.0.10 on Java 21 (`-Dspring-boot.version=`). Dependabot moves the POM property, not the matrix: update the workflow when a new Boot line appears.
+
 ## Do not
 - Loosen pins, skip the enforcer, Spotless or SpotBugs, publish from workflows, or commit secrets.
