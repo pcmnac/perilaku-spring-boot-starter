@@ -1,6 +1,6 @@
 # Changelog
 
-Format: [Keep a Changelog](https://keepachangelog.com/). Nothing has been published; versions are development builds.
+Format: [Keep a Changelog](https://keepachangelog.com/). 0.2.0 is the first release on Maven Central.
 
 ## [Unreleased]
 
