@@ -80,6 +80,11 @@ git clone https://github.com/pcmnac/perilaku-spring-boot-starter.git && cd peril
 </dependency>
 ```
 
+## Tested on
+
+Spring Boot 4.2.0 (the version the project builds on), 4.1.3 and 4.0.10 (CI legs), Java 17 and 21, with `ApplicationContextRunner`, a real
+`SpringApplication` and a servlet web application answering HTTP requests. Spring Boot 3.x is not supported (the starter targets 4.x).
+
 ## Build
 
 ```sh
@@ -97,4 +102,4 @@ and CI uses read-only permissions with actions pinned by SHA, CodeQL and depende
 
 ## License
 
-[Apache License 2.0](LICENSE).
+[MIT License](LICENSE). See also the [Code of Conduct](CODE_OF_CONDUCT.md).

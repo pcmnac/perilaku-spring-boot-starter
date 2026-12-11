@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Spring Boot auto-configuration for `io.github.pcmnac:perilaku`: scans `@BehaviorOf` classes in the application packages and builds
-behaviors with Spring autowiring. Java 17+ library, Maven, Apache 2.0, Spring Boot 4.2. Not published.
+behaviors with Spring autowiring. Java 17+ library, Maven, MIT, Spring Boot 4.2. Not published.
 
 ## Layout
 - `src/main/java/.../spring/PerilakuAutoConfiguration.java` the `BehaviorRegistry` bean and the package scan.
@@ -20,6 +20,9 @@ behaviors with Spring autowiring. Java 17+ library, Maven, Apache 2.0, Spring Bo
 - Exact versions everywhere; Spring Boot only through `spring-boot-dependencies` at `spring-boot.version`.
 - GitHub Actions pinned by SHA with a `# vX.Y.Z` comment; Dependabot commits start with `⬆️`.
 - Behaviors are not Spring beans: do not register them in the context.
+
+## CI matrix
+- Java 17 and 21 on the Boot version in the POM, plus Boot 4.1.3 and 4.0.10 on Java 21 (`-Dspring-boot.version=`). Dependabot moves the POM property, not the matrix: update the workflow when a new Boot line appears.
 
 ## Do not
 - Loosen pins, skip the enforcer, Spotless or SpotBugs, publish from workflows, or commit secrets.
