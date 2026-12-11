@@ -1,0 +1,39 @@
+name: boot-latest
+
+# Weekly canary: tests the starter against the newest released Spring Boot (final releases only), so a new
+# Boot line that breaks it shows up here as a failed run instead of in a user's project. The pom stays pinned;
+# the version is only overridden for this run with -Dspring-boot.version.
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  latest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: pcmnac/perilaku
+          ref: main
+          path: perilaku-src
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+      - id: boot
+        run: |
+          v=$(curl -fsS https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/maven-metadata.xml \
+            | grep -oE '<version>[0-9]+\.[0-9]+\.[0-9]+</version>' | sed -E 's/<\/?version>//g' | sort -V | tail -1)
+          test -n "$v"
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          echo "Testing against Spring Boot $v"
+      - run: ./mvnw -B -ntp -DskipTests -Dspotless.check.skip=true -Dspotbugs.skip=true install
+        working-directory: perilaku-src
+      - run: ./mvnw -B -ntp verify -Dspring-boot.version=${{ steps.boot.outputs.version }}
