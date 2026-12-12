@@ -1,0 +1,16 @@
+# perilaku-spring-boot-starter
+
+> Spring Boot 4 auto-configuration for perilaku: `@BehaviorOf` classes in your application packages are found and built with Spring autowiring, and a `BehaviorRegistry` bean is available. Behaviors are not Spring beans. Properties: `perilaku.enabled`, `perilaku.base-packages`. Java 17+, Maven Central `io.github.pcmnac:perilaku-spring-boot-starter`, MIT licensed.
+
+## Documentation
+
+- [Spring guide](https://pcmnac.github.io/perilaku/guides/spring/): setup, autowiring, properties, limits.
+- [README](https://raw.githubusercontent.com/pcmnac/perilaku-spring-boot-starter/main/README.md): install and a usage example.
+- [AGENTS.md](https://raw.githubusercontent.com/pcmnac/perilaku-spring-boot-starter/main/AGENTS.md): layout, commands and rules for coding agents.
+- [perilaku documentation](https://pcmnac.github.io/perilaku/): the core library, with `llms-full.txt` for every page in one file.
+
+## Project
+
+- [Source](https://github.com/pcmnac/perilaku-spring-boot-starter)
+- [Maven Central](https://central.sonatype.com/artifact/io.github.pcmnac/perilaku-spring-boot-starter)
+- [Changelog](https://raw.githubusercontent.com/pcmnac/perilaku-spring-boot-starter/main/CHANGELOG.md)

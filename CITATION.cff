@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use perilaku-spring-boot-starter, please cite it as below.
+title: perilaku-spring-boot-starter
+type: software
+abstract: Spring Boot auto-configuration for perilaku.
+authors:
+  - family-names: Coutinho
+    given-names: Paulo
+repository-code: https://github.com/pcmnac/perilaku-spring-boot-starter
+url: https://pcmnac.github.io/perilaku/guides/spring/
+license: MIT
+version: 0.2.0
+date-released: 2026-12-12
+keywords: [java, spring-boot, perilaku]
