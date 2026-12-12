@@ -9,6 +9,6 @@ authors:
 repository-code: https://github.com/pcmnac/perilaku-spring-boot-starter
 url: https://pcmnac.github.io/perilaku/guides/spring/
 license: MIT
-version: 0.2.0
+version: 1.0.0
 date-released: 2026-12-12
 keywords: [java, spring-boot, perilaku]

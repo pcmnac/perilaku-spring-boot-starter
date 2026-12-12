@@ -1,8 +1,12 @@
 # Changelog
 
-Format: [Keep a Changelog](https://keepachangelog.com/). 0.2.0 is the first release on Maven Central.
+Format: [Keep a Changelog](https://keepachangelog.com/). 1.0.0 is the first stable release; 0.2.0 was the first on Maven Central.
 
 ## [Unreleased]
+
+## [1.0.0] - 2026-12-12
+
+First stable release; depends on `perilaku` 1.0.0 and follows Semantic Versioning.
 
 ### Added
 - Test against a real servlet application; CI also builds on Spring Boot 4.1 and 4.0.
