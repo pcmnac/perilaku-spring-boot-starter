@@ -14,7 +14,7 @@ behaviors with Spring autowiring. Java 17+ library, Maven, MIT, Spring Boot 4.2.
 ## Commands
 - `./mvnw -B -ntp verify` enforcer, tests, Spotless check (needs JDK 21 for google-java-format 2.x), SpotBugs.
 - `./mvnw spotless:apply` format.
-- Depends on `perilaku` 0.2.0 from Maven Central.
+- Depends on `perilaku` 1.0.0 from Maven Central.
 
 ## Conventions
 - Exact versions everywhere; Spring Boot only through `spring-boot-dependencies` at `spring-boot.version`.

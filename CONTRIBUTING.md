@@ -1,6 +1,6 @@
 # Contributing
 
-JDK 17 or newer (CI runs 17 and 21). Use the Maven wrapper (`./mvnw`). You need `perilaku` 0.2.0 in your local Maven repository.
+JDK 17 or newer (CI runs 17 and 21). Use the Maven wrapper (`./mvnw`). You need `perilaku` 1.0.0 in your local Maven repository.
 
 ```sh
 ./mvnw -B -ntp verify

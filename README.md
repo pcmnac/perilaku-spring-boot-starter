@@ -4,8 +4,8 @@ Spring Boot auto-configuration for [perilaku](https://github.com/pcmnac/perilaku
 `@BehaviorOf`, and inject a `BehaviorRegistry`: behaviors are found in your application's packages and built with Spring, so they can
 use `@Autowired` beans.
 
-> **Status: early release (0.x).** Companion of [`perilaku`](https://github.com/pcmnac/perilaku), on Maven Central since 0.2.0. Spring Boot 4.2,
-> Java 17+. The API may still change before 1.0.
+> **Status: stable (1.0).** Companion of [`perilaku`](https://github.com/pcmnac/perilaku), on Maven Central. Spring Boot 4.2,
+> Java 17+. Follows [Semantic Versioning](https://semver.org/).
 
 [![CI](https://github.com/pcmnac/perilaku-spring-boot-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/pcmnac/perilaku-spring-boot-starter/actions/workflows/ci.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.pcmnac/perilaku-spring-boot-starter)](https://central.sonatype.com/artifact/io.github.pcmnac/perilaku-spring-boot-starter)
@@ -72,12 +72,12 @@ On Maven Central:
 <dependency>
   <groupId>io.github.pcmnac</groupId>
   <artifactId>perilaku-spring-boot-starter</artifactId>
-  <version>0.2.0</version>
+  <version>1.0.0</version>
 </dependency>
 ```
 
 ```groovy
-implementation 'io.github.pcmnac:perilaku-spring-boot-starter:0.2.0'
+implementation 'io.github.pcmnac:perilaku-spring-boot-starter:1.0.0'
 ```
 
 ## Tested on
