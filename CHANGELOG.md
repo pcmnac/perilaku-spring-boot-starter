@@ -4,6 +4,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/). 1.0.0 is the first stab
 
 ## [Unreleased]
 
+### Added
+- JaCoCo coverage gate in `verify` (line 80%, branch 90%), so coverage cannot drop unnoticed.
+
 ## [1.0.0] - 2026-12-12
 
 First stable release; depends on `perilaku` 1.0.0 and follows Semantic Versioning.

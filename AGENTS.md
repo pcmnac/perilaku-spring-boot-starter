@@ -12,7 +12,7 @@ behaviors with Spring autowiring. Java 17+ library, Maven, MIT, Spring Boot 4.2.
 - `.github/workflows` CI (17 and 21) and CodeQL. `docs/adr` decisions.
 
 ## Commands
-- `./mvnw -B -ntp verify` enforcer, tests, Spotless check (needs JDK 21 for google-java-format 2.x), SpotBugs.
+- `./mvnw -B -ntp verify` enforcer, tests, JaCoCo coverage gate, Spotless check (needs JDK 21 for google-java-format 2.x), SpotBugs.
 - `./mvnw spotless:apply` format.
 - Depends on `perilaku` 1.0.0 from Maven Central.
 
