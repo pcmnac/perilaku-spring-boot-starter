@@ -9,6 +9,8 @@ use `@Autowired` beans.
 
 [![CI](https://github.com/pcmnac/perilaku-spring-boot-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/pcmnac/perilaku-spring-boot-starter/actions/workflows/ci.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.pcmnac/perilaku-spring-boot-starter)](https://central.sonatype.com/artifact/io.github.pcmnac/perilaku-spring-boot-starter)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/pcmnac/perilaku-spring-boot-starter/badge)](https://scorecard.dev/viewer/?uri=github.com/pcmnac/perilaku-spring-boot-starter)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18097/badge)](https://www.bestpractices.dev/projects/18097)
 
 ## Use
 
